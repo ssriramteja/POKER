@@ -4,6 +4,16 @@
 
 POKER runs on Vercel. It supports a standalone estimation meeting without Jira credentials. The root URL opens a local, interactive demo with five simulated teammates. Real sessions have no bots.
 
+## Screenshots
+
+| Voting | Reveal and estimate |
+| --- | --- |
+| ![Voting table with cards face down](docs/images/voting.png) | ![Revealed cards with average and final estimate](docs/images/reveal.png) |
+
+| New session and avatars | Mobile |
+| --- | --- |
+| ![New session dialog with 24 animal avatars](docs/images/new-session.png) | <img src="docs/images/mobile.png" alt="Mobile voting table" width="260"> |
+
 ## Run a meeting
 
 1. Choose **New session** or **Invite players**. On a phone, tap the logo to open the session menu.

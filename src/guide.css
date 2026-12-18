@@ -1,0 +1,24 @@
+.guide-dialog{position:fixed;inset:auto 16px 16px auto;margin:0;width:min(365px,calc(100vw - 24px));max-height:calc(100dvh - 24px);border:1px solid var(--line);border-radius:16px;overflow:hidden;background:#fff}
+.guide-dialog::backdrop{background:#18264735;backdrop-filter:none}
+.guide-panel{display:flex;flex-direction:column;max-height:calc(100dvh - 26px);color:var(--ink)}
+.guide-top{display:flex;align-items:center;gap:9px;padding:10px 14px;color:var(--brand);background:var(--tint);border-bottom:1px solid var(--line)}
+.guide-top h2{font-size:17px;color:var(--ink)}
+.guide-top .icon{margin-left:auto}
+.guide-scroll{overflow:auto;min-height:64px;max-height:min(42dvh,340px);padding:16px;font-size:14px;overscroll-behavior:contain}
+.guide-chips{display:flex;flex-wrap:wrap;gap:7px;margin-top:12px}
+.guide-chips button,.guide-topic-list button{padding:6px 9px;border:1px solid var(--line);border-radius:8px;text-align:left;font-size:12px;color:var(--brand);background:white}
+.guide-chips button:hover,.guide-topic-list button:hover{background:var(--tint)}
+.guide-turn{display:grid;gap:6px;margin-top:15px}
+.guide-turn p{line-height:1.45;overflow-wrap:anywhere;font-size:14px}
+.guide-question{justify-self:end;max-width:90%;padding:7px 11px;border-radius:12px 12px 2px 12px;background:var(--brand);color:white}
+.guide-answer{color:var(--ink);background:#f4f6fb;padding:10px 12px;border-radius:2px 12px 12px}
+.guide-shortcut,.guide-browse{font-size:13px;font-weight:650;color:var(--brand);min-height:34px}
+.guide-compose{padding:3px 12px 12px;border-top:1px solid var(--line)}
+.guide-topic-list{display:flex;flex-wrap:wrap;gap:6px;max-height:20dvh;overflow:auto;padding:3px 1px 8px}
+.guide-compose form{display:flex;gap:6px}
+.guide-compose form .button{height:41px;width:42px;flex:none;padding:0}
+.guide-launch{white-space:nowrap}
+.sheet>.guide-launch{align-self:flex-start}
+@container(max-width:860px){.tools .guide-launch span{display:none}}
+@container(max-width:585px){.tools{flex-wrap:wrap;justify-content:flex-start}}
+@media(max-width:500px){.guide-dialog{right:12px;bottom:12px}.guide-compose input{font-size:16px}}
